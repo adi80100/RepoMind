@@ -1,0 +1,12 @@
+
+Day 2 ->
+1) secuiry config configuration has been created permission to accss and not give permission 
+2) githuboauth2 service intilize -> loadUser which return AppPrincipal ->
+                        in AppPrincipal which implete oAuth2User
+
+
+3) CurrentUser 
+
+4)dto
+
+5)controller
